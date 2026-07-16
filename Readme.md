@@ -11,8 +11,5 @@ Conflict line in branch
 New line
 Second Line
 Conflict line in conflict
-<<<<<<< HEAD
-Main
-=======
-Branch
+Main Branch
 >>>>>>> conflict-branch3
