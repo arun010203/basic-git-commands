@@ -11,3 +11,4 @@ Conflict line in branch
 New line
 Second Line
 Conflict line in conflict
+Main
